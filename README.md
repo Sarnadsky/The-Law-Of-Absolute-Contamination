@@ -5,6 +5,7 @@
 [![Version](https://img.shields.io/badge/version-1.0.0-blue)](https://github.com/Sarnadsky/The-Law-Of-Absolute-Contamination)
 [![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-green)](LICENSE.md)
 [![Languages](https://img.shields.io/badge/languages-EN%20%7C%20RU-orange)](https://github.com/Sarnadsky/The-Law-Of-Absolute-Contamination)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25859078.svg)](https://doi.org/10.5281/zenodo.25859078)
 
 **[English](#english) | [Русский](#русский)**
 
@@ -77,12 +78,12 @@ The text is open to refutation: by pointing out an error in the argument, or by 
 
 **APA:**
 ```
-Sarnadsky, N. (2026). The Law of Absolute Contamination. https://github.com/Sarnadsky/The-Law-Of-Absolute-Contamination
+Sarnadsky, N. (2026). The Law of Absolute Contamination. Zenodo. https://doi.org/10.5281/zenodo.25859078
 ```
 
 **Chicago:**
 ```
-Sarnadsky, Nikita. "The Law of Absolute Contamination." 2026. https://github.com/Sarnadsky/The-Law-Of-Absolute-Contamination
+Sarnadsky, Nikita. "The Law of Absolute Contamination." 2026. https://doi.org/10.5281/zenodo.25859078
 ```
 
 ### Author
@@ -163,12 +164,12 @@ Licensed under [Creative Commons BY-NC-SA 4.0](LICENSE.md): free to share and ad
 
 **APA:**
 ```
-Сарнадский, Н. (2026). Закон абсолютного заражения. https://github.com/Sarnadsky/The-Law-Of-Absolute-Contamination
+Сарнадский, Н. (2026). Закон абсолютного заражения. Zenodo. https://doi.org/10.5281/zenodo.25859078
 ```
 
 **Chicago:**
 ```
-Сарнадский, Никита. «Закон абсолютного заражения». 2026. https://github.com/Sarnadsky/The-Law-Of-Absolute-Contamination
+Сарнадский, Никита. «Закон абсолютного заражения». 2026. https://doi.org/10.5281/zenodo.25859078
 ```
 
 ### Автор

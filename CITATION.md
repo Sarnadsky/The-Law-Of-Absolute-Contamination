@@ -4,12 +4,12 @@
 
 **APA:**
 ```
-Sarnadsky, N. (2026). The Law of Absolute Contamination. https://github.com/Sarnadsky/The-Law-Of-Absolute-Contamination
+Sarnadsky, N. (2026). The Law of Absolute Contamination. Zenodo. https://doi.org/10.5281/zenodo.25859078
 ```
 
 **Chicago:**
 ```
-Sarnadsky, Nikita. "The Law of Absolute Contamination." 2026. https://github.com/Sarnadsky/The-Law-Of-Absolute-Contamination
+Sarnadsky, Nikita. "The Law of Absolute Contamination." 2026. https://doi.org/10.5281/zenodo.25859078
 ```
 
 **BibTeX:**
@@ -18,7 +18,9 @@ Sarnadsky, Nikita. "The Law of Absolute Contamination." 2026. https://github.com
   author = {Sarnadsky, Nikita},
   title  = {The Law of Absolute Contamination},
   year   = {2026},
-  url    = {https://github.com/Sarnadsky/The-Law-Of-Absolute-Contamination}
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25859078},
+  url       = {https://doi.org/10.5281/zenodo.25859078}
 }
 ```
 
@@ -28,12 +30,12 @@ Sarnadsky, Nikita. "The Law of Absolute Contamination." 2026. https://github.com
 
 **APA:**
 ```
-Сарнадский, Н. (2026). Закон абсолютного заражения. https://github.com/Sarnadsky/The-Law-Of-Absolute-Contamination
+Сарнадский, Н. (2026). Закон абсолютного заражения. Zenodo. https://doi.org/10.5281/zenodo.25859078
 ```
 
 **Chicago:**
 ```
-Сарнадский, Никита. «Закон абсолютного заражения». 2026. https://github.com/Sarnadsky/The-Law-Of-Absolute-Contamination
+Сарнадский, Никита. «Закон абсолютного заражения». 2026. https://doi.org/10.5281/zenodo.25859078
 ```
 
 **BibTeX:**
@@ -42,6 +44,8 @@ Sarnadsky, Nikita. "The Law of Absolute Contamination." 2026. https://github.com
   author = {Сарнадский, Никита},
   title  = {Закон абсолютного заражения},
   year   = {2026},
-  url    = {https://github.com/Sarnadsky/The-Law-Of-Absolute-Contamination}
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25859078},
+  url       = {https://doi.org/10.5281/zenodo.25859078}
 }
 ```

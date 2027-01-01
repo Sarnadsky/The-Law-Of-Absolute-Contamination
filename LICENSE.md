@@ -35,7 +35,7 @@ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
 
 When sharing or adapting this work, please attribute as follows:
 
-> Sarnadsky, N. (2026). *The Law of Absolute Contamination / Закон абсолютного заражения*. https://github.com/Sarnadsky/The-Law-Of-Absolute-Contamination  
+> Sarnadsky, N. (2026). *The Law of Absolute Contamination / Закон абсолютного заражения*. https://doi.org/10.5281/zenodo.25859078  
 > Licensed under CC BY-NC-SA 4.0
 
 ---
@@ -71,5 +71,5 @@ https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.ru
 
 При распространении или адаптации данной работы укажите авторство следующим образом:
 
-> Сарнадский, Н. (2026). *Закон абсолютного заражения / The Law of Absolute Contamination*. https://github.com/Sarnadsky/The-Law-Of-Absolute-Contamination  
+> Сарнадский, Н. (2026). *Закон абсолютного заражения / The Law of Absolute Contamination*. https://doi.org/10.5281/zenodo.25859078  
 > Лицензировано под CC BY-NC-SA 4.0
